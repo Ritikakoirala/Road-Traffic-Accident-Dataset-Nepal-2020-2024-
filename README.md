@@ -1,5 +1,7 @@
 🚦 Road Traffic Accident Data Analysis
+
 📌 Project Overview
+
 This project performs an in-depth Exploratory Data Analysis (EDA) of road traffic accident data to identify trends, high-risk regions, major causes, and severity patterns.
 The objective is to use data-driven insights to understand accident behavior and support road safety improvements.
 
